@@ -1,2 +1,2 @@
 # klyssa-releases
-Public macOS installers and release notes for Klyssa. Source stays private.
+Public macOS and Windows installers and release notes for Klyssa. Source stays private.
